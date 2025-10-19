@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0e0e0e;
+    color: white;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #52d0f3;
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-icon:hover {
+    color: #52d0f3;
+}
+
+/* Dropdown Menu */
+.dropdown {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    background: rgba(20, 20, 20, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    display: none;
+    flex-direction: column;
+    width: 220px;
+}
+
+.dropdown li {
+    list-style: none;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.dropdown li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 14px 20px;
+    transition: 0.3s;
+}
+
+.dropdown li a:hover {
+    background: #52d0f3;
+    color: black;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("main.jpeg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    color: white;
+    animation: fadeIn 2s ease;
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.scroll-btn {
+    font-size: 40px;
+    color: #52d0f3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.scroll-btn:hover {
+    color: white;
+}
+
+/* ABOUT */
+.content-section {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+/* SLIDER (POPRAVLJENO) */
+.slider {
+  position: relative;
+  max-width: 700px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.slide {
+  width: 700px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.controls {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 20px;
+}
+
+.controls span {
+  cursor: pointer;
+  font-size: 2.5rem;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  padding: 10px 15px;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.controls span:hover {
+  background: rgba(255, 255, 255, 0.8);
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* CONTACT */
+.contact {
+    padding: 100px 40px;
+    background: #101010;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button {
+    background: #52d0f3;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background: white;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+}
+
+/* Animacija */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- O našem uređaju --- */
+.device-section {
+  background: linear-gradient(145deg, #0b1220 0%, #0f1c33 100%);
+  color: #f0f4ff;
+  padding: 100px 10%;
+  text-align: center;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.device-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  color: #00c6ff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+
+.device-section h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: #00c6ff;
+  border-radius: 2px;
+}
+
+/* Paragrafi */
+.device-section p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  color: #d6e2ff;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+/* Efekat pojavljivanja kad se sekcija vidi */
+.device-section.visible p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Blagi svetlosni efekat iza naslova */
+.device-section::before {
+  content: "";
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0,198,255,0.25) 0%, transparent 70%);
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .device-section {
+    padding: 80px 5%;
+  }
+
+  .device-section h2 {
+    font-size: 2rem;
+  }
+
+  .device-section p {
+    font-size: 1rem;
+  }
+}
+
+/* ===== UPUTSTVO KORIŠĆENJA ===== */
+.uputstvo {
+  background: linear-gradient(180deg, #e0e7ff 0%, #f9fbff 100%);
+  padding: 80px 20px;
+  text-align: center;
+  color: #222; /* glavna boja */
+}
+
+.uputstvo h2 {
+  font-size: 2.2em;
+  color: #0b1a3d; /* tamna i kontrastna */
+  margin-bottom: 50px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.step {
+  background: #1e2a4a; /* tamna kartica */
+  color: #f0f4ff; /* svetli tekst */
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  /* Uklonjeno opacity i transform da se odmah vidi */
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.step .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.step h3 {
+  font-size: 1.3em;
+  color: #f0f4ff;
+  margin-bottom: 10px;
+}
+
+.step p, .step ul {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #dce4ff;
+}
+
+.step ul {
+  list-style: none;
+  padding: 0;
+}
+
+.step ul li::before {
+  content: "✔️ ";
+}
+
+.footer-text {
+  margin-top: 50px;
+  font-style: italic;
+  font-size: 1.1em;
+  color: #0b1a3d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .uputstvo {
+    padding: 60px 10px;
+  }
+
+  .uputstvo h2 {
+    font-size: 1.8em;
+  }
+
+  .step h3 {
+    font-size: 1.2em;
+  }
+
+  .step p, .step ul {
+    font-size: 0.95em;
+  }
+}
+
+.center-step {
+  grid-column: 1 / -1;   /* zauzima sve kolone grid-a, pa je centrirana */
+  max-width: 377px;       /* opcionalno da ne bude preširoko */
+  margin-left: auto;
+  margin-right: auto;
+}

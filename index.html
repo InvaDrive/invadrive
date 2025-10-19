@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="2.png">
+    <title>InvaDrive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="menu-icon" id="menu-toggle">
+                &#9776;
+            </div>
+            <ul class="dropdown" id="dropdown-menu">
+                <li><a href="#kontakt">Kontakt</a></li>
+                <li><a href="#uredjaj">O našem uređaju</a></li>
+                <li><a href="#uputstvo">Uputstvo korišćenja</a></li>
+            </ul>
+        </div>
+        <div class="logo">InvaDrive</div>      
+    </header>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>InvaDrive</h1>
+            <a href="#uredjaj" class="scroll-btn">▼</a>
+        </div>
+    </section>
+
+    <section id="uredjaj" class="device-section">
+  <h2>O našem uređaju</h2><br>
+  <p>
+    <strong>InvaDrive</strong> su pametna invalidska kolica nove generacije, osmišljena da pruže slobodu, sigurnost i samostalnost. 
+    Uređaj se može upravljati putem mobilnog telefona, a zahvaljujući integrisanom <strong>autopilotu</strong>, 
+    kolica prepoznaju <strong>semafore, saobraćajne znakove</strong> i bezbedno se kreću kroz okruženje.
+  </p>
+  <p>
+    InvaDrive koristi <strong>senzore sa svih strana</strong> kako bi detektovao prepreke i automatski reagovao u realnom vremenu. 
+    Povezan je sa <strong>bazom sistema</strong> koja omogućava da je lokacija svakog korisnika dostupna u svakom trenutku - 
+    za veću bezbednost i podršku.
+  </p>
+  <p>
+    <strong>InvaDrive</strong> nije samo prevozno sredstvo - to je tvoj inteligentni partner u svakodnevnom životu.
+  </p>
+
+    <div class="slider">
+      <div class="slides"> 
+        <img src="slika1.jpg" class="slide active" alt="Slika 1">
+        <img src="slika2.jpg" class="slide" alt="Slika 2">
+        <img src="slika3.ppm" class="slide" alt="Slika 3">
+        <img src="slika4.jpg" class="slide" alt="Slika 4">
+      </div>
+      <div class="controls">
+        <span class="prev">❮</span>
+        <span class="next">❯</span>
+        </div>
+    </div>
+  </section>
+
+    <!-- ===== UPUTSTVO KORIŠĆENJA ===== -->
+<section id="uputstvo" class="uputstvo">
+  <h2>Uputstvo korišćenja InvaDrive uređaja</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="icon">🧾</div>
+      <h3>Preuzimanje uređaja</h3>
+      <p>Korisnik preuzima InvaDrive u ovlašćenoj ustanovi (npr. centru za rehabilitaciju). Dobija fiskalni račun koji predstavlja aktivaciju uređaja.</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">📱</div>
+      <h3>Aktivacija putem aplikacije</h3>
+      <p>Na kolicima se nalazi telefon sa aplikacijom <strong>InvaDrive Control</strong>. Skeniranjem QR koda sa računa uređaj se aktivira.</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">▶️</div>
+      <h3>Pokretanje sesije</h3>
+      <p>Klikom na dugme <strong>„POČETAK“</strong> aplikacija pokreće odbrojavanje vremena, a telefon postaje kontroler za kretanje.</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">⚙️</div>
+      <h3>Upravljanje i funkcije</h3>
+      <ul>
+        <li>Pokret i kontrola pomoću ekrana</li>
+        <li>Pauza – privremeno stopira kretanje</li>
+        <li>Autopilot – automatski režim vožnje</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="icon">🤖</div>
+      <h3>Autopilot režim</h3>
+      <p>Telefon se postavlja na stalak, AI prepoznaje put, semafore i znakove. Na znak <strong>STOP</strong> kolica se zaustavljaju dok korisnik ne potvrdi nastavak.</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">🛑</div>
+      <h3>Bezbednosni aspekti</h3>
+      <p>Kolica imaju senzore sa svih strana. U slučaju prepreke, automatski se zaustavljaju i prikazuju upozorenje.</p>
+    </div>
+
+    <div class="step center-step">
+      <div class="icon">🔚</div>
+      <h3>Završetak korišćenja</h3>
+      <p>Po isteku vremena aplikacija završava sesiju i zaključava kolica. Uređaj se priprema za sledećeg korisnika.</p>
+    </div>
+  </div>
+
+  <p class="footer-text">
+    Za pomoć ili pitanja, obratite se korisničkoj podršci putem aplikacije ili Web sajta!<br><br>
+    <i><b>InvaDrive - tehnologija koja pokreće slobodu kretanja.</b></i>
+  </p>
+</section>
+
+
+    <section id="kontakt" class="contact">
+        <h2>Kontaktirajte nas</h2><br>
+        <form action="https://formspree.io/f/mdkwjzrj" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Ime i prezime" required>
+            <input type="email" name="email" placeholder="Email adresa" required>
+            <textarea name="message" placeholder="Poruka" required></textarea>
+            <button type="submit">Pošalji poruku</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 InvaDrive | Sva prava zadržana.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
